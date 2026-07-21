@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0597_000.yaml, hash: 'sha256:0132fad700ec16179fabc6f65620eadca58a6cf6ed70d13e9902343edd0f67eb'}
+  - {seq: 0, filename: KR6q0597_000.yaml, hash: 'sha256:0c1f627f8d7f4398121b903752a3f9ac711fde88fd3ff5b2ec434081ef78d227'}
   - {seq: 1, filename: KR6q0597_001.yaml, hash: 'sha256:8e3988baa47f0e808565eda1738dce72fe348e41734779a6e74c023543ccbb00'}
   - {seq: 2, filename: KR6q0597_002.yaml, hash: 'sha256:a5d3f5260f3ce15790469d968e0dea45cc43250a81f2ab91046fd1117d4bf324'}
   - {seq: 3, filename: KR6q0597_003.yaml, hash: 'sha256:068a726a53587b93055f482d1a78dd6e08bac1a4beecef16486455bcf256538a'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6q0597_005.yaml, hash: 'sha256:e7d3f6e5b81f9ddb4edec58be1b3784d9847103e55c45f558a5759bb9b827514'}
   - {seq: 6, filename: KR6q0597_006.yaml, hash: 'sha256:a73c93d2291fed8b05d4a5d812fca504c6fa06088e33e5ed89a04d7cff50b64f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0597_000.markers.yaml, hash: 'sha256:a607af0d9b089064a7c38eb07c32016904903d8ee4cce363bb23d8efaf08fb96'}
+  - {seq: 0, role: markers, filename: assets/KR6q0597_000.markers.yaml, hash: 'sha256:d8dfe6c5a88f512411da007c1d78854d9b3e525b0a7cb868b6d2645e764f11d8'}
   - {seq: 1, role: markers, filename: assets/KR6q0597_001.markers.yaml, hash: 'sha256:e01369d6b7e328d0279422a7824e5be6e9e307b58bd7bad9ee3fcdf32507387e'}
   - {seq: 2, role: markers, filename: assets/KR6q0597_002.markers.yaml, hash: 'sha256:89718c61ab97ec2ca6bfb4d347c1af495f26f1a1dc1222b6af5df6e5d22f0f8f'}
   - {seq: 3, role: markers, filename: assets/KR6q0597_003.markers.yaml, hash: 'sha256:81abe767196a609daf4bd28a03813b2787c4e23d30b3eae47068256e2a428a77'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 像
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-2
     span:
-    - front
+    - body
     - 5
     - 5
   label: 自贊
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-3
     span:
-    - front
+    - body
     - 47
     - 47
   label: 序
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-4
     span:
-    - front
+    - body
     - 47
     - 47
   label: 淨符序
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-5
     span:
-    - front
+    - body
     - 381
     - 381
   label: 傳鵬序
@@ -91,7 +91,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0597_J_000-mulu-6
     span:
-    - front
+    - body
     - 728
     - 728
   label: 總目
@@ -887,7 +887,7 @@ table_of_contents:
   label: 塔院記
   type: mulu
   level: 1
-hash: sha256:fc93893bb2689ceae9db7e737985aa53d4db9ea2ac963834974839191b941fc3
+hash: sha256:66ee0d222d6461acf1c8cf903bbe2b98f0abcdb6126a01a925ab8bd89b50df1f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
